@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm [Shabeha Khan] 👋
 
-<!--
-**Shabeha31/Shabeha31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A **Data Analyst** passionate about uncovering insights from data and turning them into actionable stories.  
+I enjoy working with data end-to-end — from cleaning and analysis to visualization and communication — to help drive smarter decisions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+
+### 📊 Languages & Libraries
+**PYTHON | SQL | PANDAS | NUMPY | MATPLOTLIB | SEABORN | PLOTLY**
+
+### 📈 Data Tools
+**EXCEL | POWER QUERY | POWER BI | TABLEAU | JUPYTER | GOOGLE SHEETS**
+
+---
+
+## 👤 About Me
+**[Shabeha Khan]**  
+**[Shabeha31]**
+
+📧 **[Shabehakhan4@gmail.com]**  
+🔗 **[https://www.linkedin.com/in/shabehazaman-khan-data-analyst/]**
+
+---
+
+✨ *Always curious, always learning, and always excited to turn data into insights.*
